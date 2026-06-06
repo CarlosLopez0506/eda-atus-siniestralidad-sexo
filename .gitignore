@@ -1,0 +1,65 @@
+# Microdatos ATUS — archivos pesados (~100 MB c/u), no versionados
+data/*.csv
+data/*.zip
+data/*.dbf
+data/*.xls
+data/*.xlsx
+data/catalogos/*.csv
+!data/catalogos/tc_entidad.csv
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env/
+__pyenv__/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporales del sistema
+.DS_Store
+Thumbs.db
+*.log
+*:Zone.Identifier
+*.Zone.Identifier
+
+# Archivos ZIP de datos fuente
+*.zip
+
+# Archivos LaTeX (reporte del curso, no forma parte del pipeline)
+*.tex
+*.aux
+*.log
+*.pdf
+
+# Carpetas y archivos residuales de estructura anterior
+/catalogos/
+/diccionario_de_datos/
+/metadatos/
+/leeme_faq.txt
+/resultados.md
+/conjunto_de_datos/
+
+# Los siguientes SÍ se incluyen (no ignorar):
+# figures/*.png   — figuras generadas, documentan el análisis
+# results/resultados.md
+# data/catalogos/tc_entidad.csv   — catálogo pequeño, sin datos personales
+# data/.gitkeep
+# data/INSTRUCCIONES.txt

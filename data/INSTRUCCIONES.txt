@@ -1,0 +1,13 @@
+Este directorio contiene los microdatos del ATUS (INEGI).
+Los archivos CSV NO están versionados (son pesados, ~100 MB cada uno).
+
+Cómo obtenerlos:
+  1. Ir a https://www.inegi.org.mx/programas/accidentes/
+  2. Descargar "conjunto_de_datos_atus_anual_csv.zip"
+  3. Extraer los archivos atus_anual_2022.csv, atus_anual_2023.csv,
+     atus_anual_2024.csv y colocarlos en esta carpeta.
+  4. (Opcional para validación) Extraer atus_anual_2021.csv y colocar aquí también.
+
+Subcarpeta catalogos/:
+  Contiene tc_entidad.csv (catálogo de entidades federativas).
+  Este archivo SÍ está versionado (es pequeño y no tiene datos personales).
