@@ -49,6 +49,9 @@ Thumbs.db
 *.log
 *.pdf
 
+# Resultados generados (no versionados)
+/results/
+
 # Carpetas y archivos residuales de estructura anterior
 /catalogos/
 /diccionario_de_datos/
